@@ -1,0 +1,213 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 5px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://img.freepik.com/premium-photo/abstract-luxury-light-cream-beige-brown-like-cotton-silk-texture-pattern-background_1258-72053.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+  }
+  
+  #gameTop {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://c4.wallpaperflare.com/wallpaper/765/436/1018/money-screensaver-wallpaper-thumb.jpg');
+    background-size: fill;
+    background-position: center;
+    padding: 40px 0;
+    color: rgb(255, 0, 0);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    margin-bottom: 0%;
+  }
+  
+  #gameBottom {
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    margin-top: 0px;
+    color: white;
+  }
+  
+  .btn-container {
+    display: inline-block;
+    margin: 20px;
+  }
+  
+  .btn {
+    width: 200px;
+    height: 60px;
+    padding: 10px 20px;
+    font-size: 20px;
+    margin: 20px;
+    cursor: pointer;
+    border: 1px black solid;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .btn:hover {
+    opacity: 0.8;
+  }
+  
+  #result {
+    font-size: 24px;
+    margin-top: 20px;
+    font-weight: bold;
+  }
+  
+  
+  .result-text {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 8px;
+  }
+  
+  .result-text.correct {
+    background-color: green;
+    color: white;
+  }
+  
+  .result-text.incorrect {
+    background-color: red;
+    color: white;
+  }
+  
+  #history {
+    margin-top: 0px;
+    font-size: 16px;
+    background-color: rgb(55, 70, 30);
+    padding: 5px;
+    max-block-size: 42px;
+  }
+  
+  #history h2 {
+    margin-top: 5px;
+  }
+  
+  .history-item {
+    margin: 3px 0;
+  }
+  
+  
+  .history-item.correct {
+    margin-top: 3px;
+    background-color: green;
+    color: white;
+    display: block;
+    padding: 5px 10px;
+    border-radius: 8px;
+  }
+  
+  .history-item.incorrect {
+    margin-top: 3px;
+    background-color: red;
+    color: white;
+    display: block;
+    padding: 5px 10px;
+    border-radius: 8px;
+  }
+  
+  #timer {
+    font-size: 50px;
+    font-weight: bold;
+    margin-left: 20px;
+  }
+  
+  .button-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  #wallet {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    background-color: #f8f9fa;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  #wagerContainer {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  #customWager {
+    font-size: 18px;
+    margin-left: 5px;
+    padding: 8px;
+    border-radius: 5px;
+    width: 100px;
+  }
+  
+  #adjustButtons {
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  #adjustButtons button {
+    padding: 0px;
+    font-size: 16px;
+    margin: 0 10px;
+    width: 30px;
+    height: 40px;
+  }
+  
+  
+  .wallet-popup {
+    position: fixed;
+    top: 100px;
+    right: 40px;
+    background-color: #fff;
+    color: #333;
+    border-radius: 10px;
+    border: 2px solid #ccc;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    padding: 20px;
+    z-index: 1000;
+    width: 180px;
+    display: none;
+  }
+  
+  .wallet-popup.show {
+    display: block;
+  }
+  
+  .wallet-popup .popup-content {
+    position: relative;
+  }
+  
+  .wallet-popup .close-button {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: #333;
+    color: white;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    text-align: center;
+    line-height: 25px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .wallet-popup h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+  }
+  
+  
+  #customWager::-webkit-outer-spin-button,
+  #customWager::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }

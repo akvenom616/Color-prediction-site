@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Picker Game</title>
+  <link rel="stylesheet" href="3rd.css">
+</head>
+<body>
+  <div id="gameTop"> 
+
+    <h1>Guess the Random Color!</h1>
+    <p>Select a color to see if your choice matches the randomly selected color.</p>
+
+    <div id="wagerContainer">
+      <label for="customWager">Enter custom wager amount:</label>
+      <input type="number" id="customWager" placeholder="Enter amount">
+      <p id="wagerWarning" style="color: red; display: none; font-size: 0.9em; margin-top: 4px;"></p>
+      <div id="adjustButtons">
+        <button id="doubleBtn" class="btn">*</button>
+        <button id="halfBtn" class="btn">/</button>
+      </div>
+    </div>
+
+    <div class="button-wrapper">
+      <div class="btn-container">
+        <button class="btn" id="redBtn" style="background-color: red; color: white;">Red</button>
+      </div>
+      <div class="btn-container">
+        <button class="btn" id="blueBtn" style="background-color: rgb(63, 53, 180); color: white;">Blue</button>
+      </div>
+      <div class="btn-container">
+        <button class="btn" id="redBtn" style="background-color: green; color: white;">Green</button>
+      </div>
+      <div class="btn-container">
+        <button class="btn" id="redBtn" style="background-color: pink; color: white;">pink</button>
+      </div>
+      <div class="btn-container">
+        <button class="btn" id="redBtn" style="background-color: cyan; color: white;">Cyan</button>
+      </div>
+      <div id="timer">10</div>
+    </div>
+
+    <p id="result"></p>
+
+  </div>
+
+  <div id="history">
+    <h2>Your Guess History:</h2>
+    <ul id="historyList"></ul>
+  </div>
+  
+ 
+  <div id="gameBottom">
+
+    <div id="wallet">
+      Wallet: <span id="walletBalance">1000</span> ₹
+    </div>
+   
+  </div>
+
+
+<div id="walletPopup" class="wallet-popup hidden">
+  <div class="popup-content">
+    <span id="closePopup" class="close-button">&times;</span>
+    <h3>Wallet Details</h3>
+    <p>Balance: <span id="popupBalance">1000</span> ₹</p>
+   
+    <button type="button">Deposit</button>
+    <button type="button">Withdraw</button>
+  </div>
+</div>
+
+  <script src="3rd.js"></script>
+</body>
+</html>
